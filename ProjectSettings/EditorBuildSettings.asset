@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Packages/com.vrsystems.cardboard-calibration/Runtime/Ruler/Ruler_Scene_xdpi.unity
+    guid: 5133818bb4d53534daa206aa65dc5a3e
+  - enabled: 1
+    path: Packages/com.vrsystems.cardboard-calibration/Runtime/Ruler/Ruler_Scene_ydpi.unity
+    guid: 30d963e1496906d4ca8e63ee73bd4b2e
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: cbd5c2b761e1f19408f5ec3cb64ead3c
+  - enabled: 1
+    path: Assets/Scenes/Lobby.unity
+    guid: 4ce89d50ae5b4824ea51f3c1219d5e39
+  - enabled: 1
+    path: Assets/Scenes/Hellenistic.unity
+    guid: ef04dbc6ae4680648984de2dd8f1b5be
+  - enabled: 1
+    path: Assets/Scenes/Classical.unity
+    guid: 9f45a35edbebc874f8a8ab57aaed7ed9
+  - enabled: 1
+    path: Assets/Scenes/Archaic.unity
+    guid: 76e7cc09cdea4824bbdf99e832c50ae0
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: ea038ade32a58e342b1bd92ac25e0560, type: 2}
