@@ -12,6 +12,7 @@ public class MainMenuController : MonoBehaviour
     public TMP_Text info;
     public TMP_Text startButtonText;
     public TMP_Text controls;
+    public TMP_Text name;
 
     private int selectedHeight = 175;
 
@@ -100,7 +101,8 @@ public class MainMenuController : MonoBehaviour
             heightLabel.text = "Pituus:";
             startButtonText.text = "Aloita";
             info.text = "Pelaa seisaaltaan varmistaaksesi parhaan kokemuksen.";
-            controls.text = "Teleportoi käyttäen\nnappia.\nKierrä päätäsi\nkulkeaksesi ovista.\nInfo-ikonit\nlaajentuvat\nkatseella."; 
+            controls.text = "Teleportoi käyttäen\nnappia.\nKierrä päätäsi\nkulkeaksesi ovista.\nInfo-ikonit\nlaajentuvat\nkatseella.";
+            name.text = "Tekijä Jussi Saariniemi";
         }
         else
         {
@@ -109,6 +111,7 @@ public class MainMenuController : MonoBehaviour
             startButtonText.text = "Start";
             info.text = "Play standing up for the best experience.";
             controls.text = "Use the button\nto teleport.\nTwist your head\nto go through\ndoors.\nInfo icons expand\nby gaze."; 
+            name.text = "Created by Jussi Saariniemi";
         }
     }
 
